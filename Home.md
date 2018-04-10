@@ -2,17 +2,19 @@ Welcome to the Berkeley Mobile Android wiki! We're a team of volunteer developer
 
 This wiki will hold mainly documentation, best practices, and other guidelines.
 
-The application consists of six modules:
-* [Controllers](app/src/main/java/com/asuc/asucmobile/controllers): Retrofit configuration and some 
-legacy controllers that fetch JSON for map data.
-* [Fragments](app/src/main/java/com/asuc/asucmobile/fragments): fragments populating various UI elements
-* [Activity](app/src/main/java/com/asuc/asucmobile/main): the main screens (e.g. `Open*Activity.java`) 
-* [Models](app/src/main/java/com/asuc/asucmobile/models): data models including POJO for Retrofit
-* [Responses](app/src/main/java/com/asuc/asucmobile/models/responses): POJO for Retrofit responses with deeper
-structure
-* [Utilities](app/src/main/java/com/asuc/asucmobile/utilities): some misc. utilities, most are deprecated
-
-With love,
+With love <3,
 Alex, Rustie, Sudarshan, Sid, Michael
-
 Berkeley Mobile Android Spring 2018
+
+***
+
+The application consists of six modules:
+* [Controllers](https://github.com/asuc-octo/berkeley-mobile-android/wiki/Controllers): Retrofit configuration and some 
+legacy controllers that fetch JSON for map data.
+* [Fragments](https://github.com/asuc-octo/berkeley-mobile-android/wiki/Fragments): fragments populating various UI elements
+* [Activity](https://github.com/asuc-octo/berkeley-mobile-android/wiki/Activities): the main screens (e.g. `Open*Activity.java`) 
+* [Models](https://github.com/asuc-octo/berkeley-mobile-android/wiki/Models): data models including POJO for Retrofit
+* [Responses](https://github.com/asuc-octo/berkeley-mobile-android/wiki/Responses): POJO for Retrofit responses with deeper
+structure
+* [Utilities](https://github.com/asuc-octo/berkeley-mobile-android/wiki/Utilities): some misc. utilities, most are deprecated
+
