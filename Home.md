@@ -3,8 +3,8 @@ Welcome to the Berkeley Mobile Android wiki! We're a team of volunteer developer
 This wiki will hold mainly documentation, best practices, and other guidelines.
 
 With love <3,
-Alex, Rustie, Sudarshan, Sid, Michael
-Berkeley Mobile Android Spring 2018
+Rustie, Sid, Derrick, Yiling
+Berkeley Mobile Android Spring 2019
 
 ***
 
