@@ -1,7 +1,6 @@
 * [Home](https://github.com/asuc-octo/berkeley-mobile-android/wiki)
 * [Controllers](https://github.com/asuc-octo/berkeley-mobile-android/wiki/Controllers)
 * [Dagger](https://github.com/asuc-octo/berkeley-mobile-android/wiki/Dagger)
-  * [Dagger 2 Migration](https://github.com/asuc-octo/berkeley-mobile-android/wiki/Dagger-2-Migration)
 * [Domain](https://github.com/asuc-octo/berkeley-mobile-android/wiki/Domain)
   * [Adapters](https://github.com/asuc-octo/berkeley-mobile-android/wiki/Adapters)
   * [Fragments](https://github.com/asuc-octo/berkeley-mobile-android/wiki/Fragments)
@@ -12,3 +11,7 @@
 * [Infrastructure](https://github.com/asuc-octo/berkeley-mobile-android/wiki/Infrastructure)
 * [Utilities](https://github.com/asuc-octo/berkeley-mobile-android/wiki/Utilities)
 * [Values](https://github.com/asuc-octo/berkeley-mobile-android/wiki/Values)
+* Functional Docs
+  * [Dagger 2 Migration](https://github.com/asuc-octo/berkeley-mobile-android/wiki/Dagger-2-Migration)
+  * [Lombok Migration](https://github.com/asuc-octo/berkeley-mobile-android/wiki/Lombok-Migration)
+
