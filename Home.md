@@ -8,7 +8,7 @@ Berkeley Mobile Android Spring 2019
 
 ---
 
-The application consists of six modules:
+The application consists of six modules: See the side bar for wiki structure.
 
 * Controllers: Some legacy controllers that fetch JSON for map data.
 * Dagger: Dagger 2 dependency injection configuration components and modules
