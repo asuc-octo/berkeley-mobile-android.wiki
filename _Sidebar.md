@@ -1,7 +1,7 @@
 * [Home](https://github.com/asuc-octo/berkeley-mobile-android/wiki)
 * [Controllers](https://github.com/asuc-octo/berkeley-mobile-android/wiki/Controllers)
 * [Dagger](https://github.com/asuc-octo/berkeley-mobile-android/wiki/Dagger)
-* [Domain](https://github.com/asuc-octo/berkeley-mobile-android/wiki/Domain)
+* Domain
   * [Adapters](https://github.com/asuc-octo/berkeley-mobile-android/wiki/Adapters)
   * [Fragments](https://github.com/asuc-octo/berkeley-mobile-android/wiki/Fragments)
   * [Main](https://github.com/asuc-octo/berkeley-mobile-android/wiki/Activities)
